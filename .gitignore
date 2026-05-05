@@ -1,0 +1,76 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.key
+*.pem
+credentials.json
+token.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Neo4j local folders
+neo4j/
+neo4j_data/
+neo4j_logs/
+neo4j_import/
+neo4j_plugins/
+
+# Project outputs
+outputs/
+!outputs/.gitkeep
+
+# Keep data folder but ignore large local data if needed
+data/*.csv
+data/*.json
+data/*.xlsx
+!data/tech_company_corpus.txt
+!data/.gitkeep
+
+# Docker override
+docker-compose.override.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+*.tmp

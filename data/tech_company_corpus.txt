@@ -1,0 +1,39 @@
+OpenAI was founded by Sam Altman, Greg Brockman, Ilya Sutskever, Wojciech Zaremba, John Schulman, and Elon Musk in 2015. OpenAI develops artificial intelligence models such as GPT-4 and ChatGPT.
+
+Microsoft invested in OpenAI and integrated OpenAI models into Azure AI and Microsoft Copilot. Microsoft is a major technology company founded by Bill Gates and Paul Allen in 1975.
+
+Google was founded by Larry Page and Sergey Brin in 1998. Google owns DeepMind, an artificial intelligence research company.
+
+DeepMind was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman in 2010. DeepMind created AlphaGo, a system that defeated Lee Sedol in the game of Go.
+
+Meta was founded by Mark Zuckerberg. Meta develops Llama, an open-source large language model family.
+
+Anthropic was founded by Dario Amodei and Daniela Amodei. Anthropic develops Claude, an AI assistant.
+
+Amazon founded AWS as a cloud computing platform. AWS provides machine learning services and cloud infrastructure.
+
+NVIDIA was founded by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA develops GPUs used for artificial intelligence training.
+
+Apple was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne. Apple develops Siri and integrates AI features into its products.
+
+Tesla was founded by Martin Eberhard and Marc Tarpenning. Elon Musk later became a major investor and CEO of Tesla. Tesla develops electric vehicles and autonomous driving technologies.
+
+xAI was founded by Elon Musk. xAI develops Grok, an AI chatbot integrated with X.
+
+IBM develops Watson, an artificial intelligence system. IBM was founded by Charles Ranlett Flint in 1911.
+
+Oracle was founded by Larry Ellison, Bob Miner, and Ed Oates. Oracle develops database software and cloud services.
+
+Salesforce was founded by Marc Benioff, Parker Harris, Dave Moellenhoff, and Frank Dominguez. Salesforce develops CRM software and Einstein AI.
+
+Adobe was founded by John Warnock and Charles Geschke. Adobe develops creative software and Firefly, a generative AI model.
+
+Intel was founded by Robert Noyce and Gordon Moore. Intel develops CPUs and AI acceleration hardware.
+
+AMD was founded by Jerry Sanders. AMD develops CPUs and GPUs used in data centers and AI workloads.
+
+Samsung develops semiconductors, smartphones, and AI-enabled devices. Samsung competes with Apple in the smartphone market.
+
+ByteDance owns TikTok. ByteDance develops recommendation algorithms and AI-powered content platforms.
+
+Baidu develops Ernie Bot, a Chinese large language model. Baidu is a major AI and search company in China.
