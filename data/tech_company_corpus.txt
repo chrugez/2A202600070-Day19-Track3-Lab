@@ -37,3 +37,163 @@ Samsung develops semiconductors, smartphones, and AI-enabled devices. Samsung co
 ByteDance owns TikTok. ByteDance develops recommendation algorithms and AI-powered content platforms.
 
 Baidu develops Ernie Bot, a Chinese large language model. Baidu is a major AI and search company in China.
+
+Tencent was founded by Ma Huateng, Zhang Zhidong, Xu Chenye, Chen Yidan, and Zeng Liqing in 1998. Tencent owns WeChat and develops cloud, gaming, and artificial intelligence services.
+
+Alibaba was founded by Jack Ma and other co-founders in 1999. Alibaba develops e-commerce platforms, cloud computing services, and AI products through Alibaba Cloud.
+
+Huawei was founded by Ren Zhengfei in 1987. Huawei develops telecommunications equipment, smartphones, cloud services, and AI chips.
+
+Sony was founded by Masaru Ibuka and Akio Morita in 1946. Sony develops consumer electronics, PlayStation gaming systems, image sensors, and entertainment products.
+
+Nintendo was founded by Fusajiro Yamauchi in 1889. Nintendo develops gaming consoles and video game franchises such as Mario, Zelda, and Pokemon.
+
+Netflix was founded by Reed Hastings and Marc Randolph in 1997. Netflix develops video streaming services and recommendation algorithms.
+
+Spotify was founded by Daniel Ek and Martin Lorentzon in 2006. Spotify develops music streaming services and audio recommendation systems.
+
+Uber was founded by Garrett Camp and Travis Kalanick in 2009. Uber develops ride-hailing, delivery, and mobility platforms.
+
+Airbnb was founded by Brian Chesky, Joe Gebbia, and Nathan Blecharczyk in 2008. Airbnb develops a marketplace for short-term lodging and travel experiences.
+
+Stripe was founded by Patrick Collison and John Collison in 2010. Stripe develops payment infrastructure for internet businesses.
+
+PayPal was founded by Max Levchin, Peter Thiel, Luke Nosek, and other co-founders in 1998. PayPal develops digital payment services and online financial tools.
+
+Square was founded by Jack Dorsey and Jim McKelvey in 2009. Square, now part of Block, develops payment terminals and financial software for merchants.
+
+Block was founded by Jack Dorsey and Jim McKelvey. Block develops financial technology products including Square, Cash App, and Bitcoin-related services.
+
+Coinbase was founded by Brian Armstrong and Fred Ehrsam in 2012. Coinbase develops cryptocurrency exchange and digital asset custody services.
+
+Binance was founded by Changpeng Zhao in 2017. Binance develops cryptocurrency exchange infrastructure and blockchain-related services.
+
+Cloudflare was founded by Matthew Prince, Michelle Zatlyn, and Lee Holloway in 2009. Cloudflare provides content delivery, internet security, and edge computing services.
+
+Datadog was founded by Olivier Pomel and Alexis Le-Quoc in 2010. Datadog develops observability, monitoring, and security tools for cloud applications.
+
+Snowflake was founded by Benoit Dageville, Thierry Cruanes, and Marcin Zukowski in 2012. Snowflake develops a cloud data warehouse and data cloud platform.
+
+Databricks was founded by Ali Ghodsi, Matei Zaharia, Reynold Xin, Ion Stoica, and other Apache Spark creators in 2013. Databricks develops a lakehouse platform for data engineering, analytics, and machine learning.
+
+MongoDB was founded by Dwight Merriman, Eliot Horowitz, and Kevin Ryan in 2007. MongoDB develops a document database used by application developers.
+
+Redis was created by Salvatore Sanfilippo in 2009. Redis is an in-memory data store used for caching, messaging, and real-time applications.
+
+Elastic was founded by Shay Banon, Steven Schuurman, Uri Boness, and Simon Willnauer in 2012. Elastic develops Elasticsearch, Kibana, and observability tools.
+
+Confluent was founded by Jay Kreps, Neha Narkhede, and Jun Rao in 2014. Confluent develops a data streaming platform based on Apache Kafka.
+
+GitHub was founded by Tom Preston-Werner, Chris Wanstrath, P. J. Hyett, and Scott Chacon in 2008. GitHub develops source code hosting and collaboration tools.
+
+GitLab was founded by Dmitriy Zaporozhets and Sid Sijbrandij in 2011. GitLab develops a DevSecOps platform for software delivery.
+
+Atlassian was founded by Mike Cannon-Brookes and Scott Farquhar in 2002. Atlassian develops Jira, Confluence, Bitbucket, and collaboration software.
+
+JetBrains was founded by Sergey Dmitriev, Valentin Kipiatkov, and Eugene Belyaev in 2000. JetBrains develops IntelliJ IDEA, PyCharm, Kotlin, and developer productivity tools.
+
+Red Hat was founded by Bob Young and Marc Ewing in 1993. Red Hat develops enterprise Linux, OpenShift, and open-source cloud software.
+
+Canonical was founded by Mark Shuttleworth in 2004. Canonical develops Ubuntu and cloud infrastructure software.
+
+Docker was founded by Solomon Hykes in 2013. Docker develops containerization tools and container image workflows for developers.
+
+Kubernetes was originally developed by Google and released as open source in 2014. Kubernetes orchestrates containers across distributed infrastructure.
+
+HashiCorp was founded by Mitchell Hashimoto and Armon Dadgar in 2012. HashiCorp develops Terraform, Vault, Consul, and infrastructure automation tools.
+
+Vercel was founded by Guillermo Rauch in 2015. Vercel develops cloud deployment infrastructure for frontend applications and created Next.js.
+
+Netlify was founded by Mathias Biilmann and Christian Bach in 2014. Netlify develops a web deployment platform for static sites, serverless functions, and frontend workflows.
+
+Heroku was founded by James Lindenbaum, Adam Wiggins, and Orion Henry in 2007. Heroku develops a platform-as-a-service for deploying web applications.
+
+DigitalOcean was founded by Ben Uretsky, Moisey Uretsky, Mitch Wainer, Jeff Carr, and Alec Hartman in 2011. DigitalOcean provides cloud servers, managed databases, and developer infrastructure.
+
+Linode was founded by Christopher Aker in 2003. Linode provides cloud computing services and virtual private servers.
+
+OVHcloud was founded by Octave Klaba in 1999. OVHcloud provides cloud infrastructure, dedicated servers, and hosting services.
+
+SAP was founded by Dietmar Hopp, Hasso Plattner, Claus Wellenreuther, Klaus Tschira, and Hans-Werner Hector in 1972. SAP develops enterprise resource planning and business software.
+
+ServiceNow was founded by Fred Luddy in 2004. ServiceNow develops workflow automation and IT service management software.
+
+Workday was founded by Dave Duffield and Aneel Bhusri in 2005. Workday develops human capital management and financial management software.
+
+Zoom was founded by Eric Yuan in 2011. Zoom develops video conferencing, chat, phone, and collaboration software.
+
+Slack was founded by Stewart Butterfield, Eric Costello, Cal Henderson, and Serguei Mourachov in 2009. Slack develops workplace messaging and collaboration software.
+
+Dropbox was founded by Drew Houston and Arash Ferdowsi in 2007. Dropbox develops cloud file storage, synchronization, and collaboration services.
+
+Box was founded by Aaron Levie and Dylan Smith in 2005. Box develops cloud content management and file collaboration services.
+
+DocuSign was founded by Tom Gonser, Court Lorenzini, and Eric Ranft in 2003. DocuSign develops electronic signature and agreement management software.
+
+Twilio was founded by Jeff Lawson, Evan Cooke, and John Wolthuis in 2008. Twilio develops communication APIs for messaging, voice, email, and customer engagement.
+
+Shopify was founded by Tobias Lutke, Daniel Weinand, and Scott Lake in 2006. Shopify develops e-commerce software for online stores and retail businesses.
+
+Instacart was founded by Apoorva Mehta, Max Mullen, and Brandon Leonardo in 2012. Instacart develops online grocery delivery and retail technology services.
+
+DoorDash was founded by Tony Xu, Stanley Tang, Andy Fang, and Evan Moore in 2013. DoorDash develops food delivery and local commerce logistics services.
+
+Snap was founded by Evan Spiegel, Bobby Murphy, and Reggie Brown in 2011. Snap develops Snapchat, augmented reality tools, and camera-based social products.
+
+Pinterest was founded by Ben Silbermann, Paul Sciarra, and Evan Sharp in 2010. Pinterest develops visual discovery, search, and recommendation products.
+
+Reddit was founded by Steve Huffman, Alexis Ohanian, and Aaron Swartz in 2005. Reddit develops online communities and discussion platforms.
+
+Discord was founded by Jason Citron and Stanislav Vishnevskiy in 2015. Discord develops voice, video, and text communication tools for communities.
+
+Roblox was founded by David Baszucki and Erik Cassel in 2004. Roblox develops an online platform for user-generated games and virtual experiences.
+
+Epic Games was founded by Tim Sweeney in 1991. Epic Games develops Fortnite, Unreal Engine, and digital game distribution services.
+
+Unity Technologies was founded by David Helgason, Nicholas Francis, and Joachim Ante in 2004. Unity develops a real-time 3D engine for games, simulations, and interactive applications.
+
+Electronic Arts was founded by Trip Hawkins in 1982. Electronic Arts develops and publishes video games such as FIFA, The Sims, and Battlefield.
+
+Activision Blizzard was formed from the merger of Activision and Vivendi Games in 2008. Activision Blizzard develops video game franchises such as Call of Duty, World of Warcraft, and Diablo.
+
+Qualcomm was founded by Irwin Jacobs, Andrew Viterbi, Harvey White, Adelia Coffman, Andrew Cohen, Klein Gilhousen, and Franklin Antonio in 1985. Qualcomm develops mobile processors, modems, and wireless communication technologies.
+
+Broadcom was founded by Henry Samueli and Henry Nicholas in 1991. Broadcom develops semiconductors, networking chips, and infrastructure software.
+
+ARM was founded by Acorn Computers, Apple, and VLSI Technology in 1990. ARM develops processor architectures used in mobile, embedded, and data center chips.
+
+TSMC was founded by Morris Chang in 1987. TSMC manufactures semiconductors for companies such as Apple, NVIDIA, AMD, and Qualcomm.
+
+ASML was founded in 1984 as a joint venture between ASM International and Philips. ASML develops lithography machines used to manufacture advanced semiconductors.
+
+Micron Technology was founded by Ward Parkinson, Joe Parkinson, Dennis Wilson, and Doug Pitman in 1978. Micron develops memory and storage products such as DRAM and NAND flash.
+
+SK Hynix was founded as Hyundai Electronics in 1983. SK Hynix develops memory semiconductors including DRAM and NAND flash.
+
+MediaTek was founded by Tsai Ming-kai in 1997. MediaTek develops chipsets for smartphones, smart TVs, networking devices, and Internet of Things products.
+
+Supermicro was founded by Charles Liang, Sara Liu, and Chiu-Chu Liu in 1993. Supermicro develops servers, storage systems, and data center hardware.
+
+Dell Technologies was founded by Michael Dell in 1984. Dell develops personal computers, servers, storage systems, and enterprise infrastructure.
+
+HP was founded by Bill Hewlett and Dave Packard in 1939. HP develops personal computers, printers, and related technology products.
+
+Lenovo was founded by Liu Chuanzhi and other engineers in 1984. Lenovo develops personal computers, tablets, smartphones, and enterprise hardware.
+
+Xiaomi was founded by Lei Jun and co-founders in 2010. Xiaomi develops smartphones, smart home devices, and consumer electronics.
+
+Oppo was founded by Tony Chen in 2004. Oppo develops smartphones, mobile devices, and imaging technologies.
+
+Vivo was founded by Shen Wei in 2009. Vivo develops smartphones, mobile software, and consumer electronics.
+
+Nokia was founded by Fredrik Idestam, Leo Mechelin, and Eduard Polon in 1865. Nokia develops telecommunications equipment and network infrastructure.
+
+Ericsson was founded by Lars Magnus Ericsson in 1876. Ericsson develops telecommunications equipment, 5G networks, and network software.
+
+Palantir was founded by Peter Thiel, Alex Karp, Joe Lonsdale, Stephen Cohen, and Nathan Gettings in 2003. Palantir develops data integration and analytics platforms for organizations.
+
+Anduril was founded by Palmer Luckey, Brian Schimpf, Trae Stephens, Matt Grimm, and Joseph Chen in 2017. Anduril develops defense technology, autonomous systems, and surveillance platforms.
+
+Scale AI was founded by Alexandr Wang and Lucy Guo in 2016. Scale AI develops data labeling and model evaluation infrastructure for artificial intelligence systems.
+
+Hugging Face was founded by Clement Delangue, Julien Chaumond, and Thomas Wolf in 2016. Hugging Face develops open-source machine learning tools, model hubs, and datasets.

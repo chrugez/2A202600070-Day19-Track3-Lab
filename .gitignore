@@ -40,7 +40,7 @@ neo4j_import/
 neo4j_plugins/
 
 # Project outputs
-outputs/
+# outputs/
 !outputs/.gitkeep
 
 # Keep data folder but ignore large local data if needed
